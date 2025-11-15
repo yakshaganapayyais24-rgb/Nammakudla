@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Namma Kudla — Travel Blog (Milestone 1)</title>
+  <meta name="description" content="Namma Kudla: travel blog for Kudla/Mangalore — sample milestone build" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">NK</div>
+        <div>
+          <div class="brand-title">Namma Kudla</div>
+          <div class="brand-sub muted">Travel blog — Milestone-1</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/blog">Blog</a></li>
+          <li><a href="#/destinations">Destinations</a></li>
+          <li><a href="#/guides">Guides</a></li>
+          <li><a href="#/about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <button class="btn ghost" id="subscribeBtn">Subscribe</button>
+        <button class="btn" id="newPostBtn">+ New Post</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <footer>
+    <div class="container">
+      © Namma Kudla — sample travel blog • Created for Milestone 1
+    </div>
+  </footer>
+
+  <!-- Modal for new post -->
+  <div id="modal" class="modal">
+    <div class="modal-card">
+      <h3>Create a New Post</h3>
+      <div class="grid">
+        <input id="postTitleInput" placeholder="Title" />
+        <input id="postAuthorInput" placeholder="Author" />
+        <textarea id="postContentInput" rows="6" placeholder="Write content (HTML allowed)"></textarea>
+        <input id="postTagsInput" placeholder="Comma-separated tags" />
+        <input id="postImageInput" type="file" accept="image/*" />
+        <div class="modal-actions">
+          <button class="btn ghost" id="cancelPost">Cancel</button>
+          <button class="btn" id="savePost">Publish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
